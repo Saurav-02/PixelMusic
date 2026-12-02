@@ -1,0 +1,8 @@
+**Version 4.5.3 (PixelMusic) & Offline v1.11 (Local Edition)**
+
+✨ **New Release** — Introducing the dedicated **PixelMusic Local (Offline) Edition**, Android 17 bug fixes, performance improvements, and under-the-hood stability updates.
+
+* 📦 **New Local Edition App (`com.saurav.pm.local`):** A dedicated, lightweight offline-only PixelMusic edition built for local audio libraries, featuring a local-library Daily Mix generator, streamlined local Search and Library controls, and zero online/cloud clutter.
+* 🤖 **Android 17 Bug Fixes:** Resolved compatibility and stability issues on Android 17 across playback services, media controls, and UI rendering.
+* ⚡ **Performance Improvements:** Faster app startup, smoother list scrolling and sheet transitions, and reduced background CPU and memory overhead.
+* 🔧 **Under-the-Hood Bug Fixes:** Improved AI lyrics translation (including plain/unsynced lyrics support, blank-line handling, and multi-provider fallback), restored Quick Picks pull-to-refresh and PixelJam playback sync, and refined in-app updater version handling.
