@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_top_bar_title">ڕێکخستنەکان</string>
+    <string name="settings_accounts_row_title">هەژمارەکان</string>
+    <string name="settings_accounts_row_subtitle">بەڕێوەبردنی تێلیگرام، گووگڵ درایڤ، NetEase و خزمەتگوزارییەکانی تر</string>
+
+    <string name="settings_category_library_title">کتێبخانە و سەرچاوەکان</string>
+    <string name="settings_category_library_subtitle">فۆڵدەرە ناوخۆییەکان، پشکنەر، ناوچەی ناوەڕۆک و فلتەرەکان</string>
+    <string name="settings_category_content_title">ناوەڕۆک</string>
+    <string name="settings_category_content_subtitle">وڵاتی ناوەڕۆک، زمان، فلتەر و سەرچاوەکانی پێشنیار</string>
+    <string name="settings_category_appearance_title">ڕووکار</string>
+    <string name="settings_category_appearance_subtitle">ڕووپۆش، نەخشە و شێوازە بینراوەکان</string>
+    <string name="settings_category_playback_title">لێدان</string>
+    <string name="settings_category_playback_subtitle">ڕەفتاری دەنگ، تێکەڵکردن و لێدان لە پاشبنەما</string>
+    <string name="settings_category_behavior_title">ڕەفتار</string>
+    <string name="settings_category_behavior_subtitle">ئاماژەکان، لەرزین و ڕەفتاری گەڕان</string>
+    <string name="settings_category_ai_title">تێکەڵکردنی ژیری دەستکرد (β)</string>
+    <string name="settings_category_ai_subtitle">دابینکەرانی AI، کلیلەکانی API و ڕێکخستنەکانی مۆدێل</string>
+    <string name="settings_category_backup_title">پاشەکەوتکردن و گەڕاندنەوە</string>
+    <string name="settings_category_backup_subtitle">هەناردەکردن و گەڕاندنەوەی داتا کەسییەکانی ئەپ</string>
+    <string name="settings_category_developer_title">بژاردەکانی گەشەپێدەر</string>
+    <string name="settings_category_developer_subtitle">تایبەتمەندییە تاقیکارییەکان و چاککردنەوە</string>
+    <string name="settings_category_equalizer_title">کاریگەری دەنگی</string>
+    <string name="settings_category_equalizer_subtitle">ئیکوالایزەر، AutoEQ، دەنگی سێ ڕەهەندی و کاریگەرییەکان</string>
+    <string name="settings_category_device_capabilities_title">تواناکانی ئامێر</string>
+    <string name="settings_category_device_capabilities_subtitle">تایبەتمەندییەکانی دەنگ، کۆدێک و زانیاری دیکۆدەر</string>
+    <string name="settings_category_about_title">دەربارە</string>
+    <string name="settings_category_about_subtitle">زانیاری ئەپ، وەشان و سوپاسنامە</string>
+
+    <string name="label_on">کارا</string>
+    <string name="label_off">ناکارا</string>
+    <string name="label_enabled">چالاککراو</string>
+    <string name="label_disabled">ناچالاککراو</string>
+    <string name="cd_open">کردنەوە</string>
+    <string name="cd_select_all">هەڵبژاردنی هەموو</string>
+    <string name="cd_clear_selection">سڕینەوەی هەڵبژاردن</string>
+    <string name="cd_close_notice">داخستنی ئاگاداری</string>
+
+    <!-- Appearance & Background Wallpaper -->
+    <string name="setcat_global_theme">ڕووپۆشی گشتی</string>
+    <string name="setcat_language_label">زمانی ئەپ</string>
+    <string name="setcat_language_desc">ئەو زمانە هەڵبژێرە کە لە ڕووکاری ئەپەکەدا بەکاردێت.</string>
+    <string name="setcat_language_system">بنەڕەتی سیستەم</string>
+    <string name="setcat_language_persian">فارسی</string>
+    <string name="setcat_language_kurdish">کوردی</string>
+    <string name="setcat_app_background">پاشبنەمای ئەپ</string>
+    <string name="setcat_background_wallpaper_label">وێنەی پاشبنەما</string>
+    <string name="setcat_background_wallpaper_desc">هەڵبژاردنی پاشبنەمایەک بۆ نیوەی سەرەوەی پەڕەکانی سەرەکی و گەڕان</string>
+    <string name="setcat_bg_style_default">بنەڕەتی (ڕەنگی جێگیر)</string>
+    <string name="setcat_bg_style_gradient_blur">تەڵخی گرادیانت (Material You)</string>
+    <string name="setcat_bg_style_music_notes">نۆتەکانی مۆسیقا (تاریک/ڕووناک خۆکار)</string>
+    <string name="setcat_bg_style_live_blur">تەڵخی زیندوو (بەرگی گۆرانی)</string>
+    <string name="setcat_bg_style_custom">وێنەی دڵخواز لە گەلەری</string>
+    <string name="setcat_wallpaper_opacity">ڕوونی پاشبنەما</string>
+    <string name="setcat_wallpaper_blur">تەڵخی پاشبنەما</string>
+
+    <string name="setcat_app_theme_label">ڕووپۆشی ئەپ</string>
+    <string name="setcat_app_theme_desc">گۆڕین لە نێوان ڕووناک، تاریک یان پەیڕەوکردنی سیستەم.</string>
+    <string name="setcat_app_font_label">فۆنتی ئەپ</string>
+    <string name="setcat_app_font_desc">هەڵبژاردن لە نێوان فۆنتی PixelMusic و فۆنتی بنەڕەتی سیستەم.</string>
+    <string name="setcat_font_pixelmusic">بنەڕەتی PixelMusic</string>
+    <string name="setcat_font_system">بنەڕەتی سیستەم</string>
+    <string name="setcat_theme_light">ڕووپۆشی ڕووناک</string>
+    <string name="setcat_theme_dark">ڕووپۆشی تاریک</string>
+    <string name="setcat_theme_follow_system">پەیڕەوکردنی سیستەم</string>
+    <string name="setcat_app_color_palette_label">ڕەنگەکانی ئەپ</string>
+    <string name="setcat_app_color_palette_desc">هەڵبژاردنی ڕەنگ یان گونجاندن لەگەڵ ڕەنگەکانی سیستەم.</string>
+    <string name="setcat_color_palette_dynamic">داینامیک (سیستەم)</string>
+    <string name="setcat_color_palette_bw">ڕەش و سپی</string>
+    <string name="setcat_color_palette_album_art">زیندوو (بەرگی ئەلبووم)</string>
+    <string name="setcat_color_palette_yellow">زەردی تاک‌ڕەنگ</string>
+    <string name="setcat_color_palette_sage">سەوزی نەعنایی</string>
+    <string name="setcat_color_palette_peach">قۆخی مەرجانی</string>
+    <string name="setcat_color_palette_ocean">شینی ئۆقیانووس</string>
+    <string name="setcat_color_palette_lavender">لاڤەندەر</string>
+    <string name="setcat_color_palette_rose">پەمەیی کوارتز</string>
+    <string name="setcat_color_palette_crimson">سووری تۆخ</string>
+    <string name="setcat_color_palette_teal">سەوزەشینی تۆخ</string>
+    <string name="setcat_color_palette_espresso">مۆکا</string>
+
+    <string name="setcat_now_playing">ئێستا لێدەدرێت</string>
+    <string name="setcat_player_theme_label">ڕووپۆشی لێدەر</string>
+    <string name="setcat_player_theme_desc">شێوازی لێدەری سەرئاو هەڵبژێرە.</string>
+    <string name="setcat_player_theme_album_art">بەرگی ئەلبووم</string>
+    <string name="setcat_player_theme_dynamic">داینامیکی سیستەم</string>
+    <string name="setcat_player_design_style_label">شێوازی دیزاینی لێدەر</string>
+    <string name="setcat_player_design_style_desc">نەخشە و شێوازی پەڕەی ئێستا لێدەدرێت هەڵبژێرە</string>
+    <string name="setcat_player_design_default">بنەڕەتی</string>
+    <string name="setcat_player_design_immersive">نوقمبوو</string>
+    <string name="setcat_player_design_immersive_extended">نوقمبووی فراوان</string>
+    <string name="setcat_player_design_complex">ئاڵۆز</string>
+    <string name="setcat_player_design_wave">شەپۆل</string>
+    <string name="setcat_player_design_pillars">ستوونەکان</string>
+    <string name="setcat_player_design_expressive">دەربڕین</string>
+    <string name="setcat_show_player_file_info_title">پیشاندانی زانیاری پەڕگەی لێدەر</string>
+    <string name="setcat_show_player_file_info_subtitle">پیشاندانی کۆدێک، بێترەیت و ڕێژەی نموونە لە بەشی لێدان.</string>
+    <string name="setcat_album_art_palette_title">شێوازی ڕەنگی بەرگی ئەلبووم</string>
+    <string name="setcat_album_art_palette_subtitle">ئێستا: %1$s. کردنەوەی پێشبینینی زیندوو و هەڵبژاردن.</string>
+
+    <string name="setcat_app_navigation_section">گەڕانی ئەپ</string>
+    <string name="setcat_default_tab_label">تابی بنەڕەتی</string>
+    <string name="setcat_default_tab_desc">ئەو تابە هەڵبژێرە کە لە کاتی کردنەوەی PixelMusic دەکرێتەوە.</string>
+    <string name="setcat_tab_home">سەرەکی</string>
+    <string name="setcat_tab_explore">گەڕان</string>
+    <string name="setcat_tab_library">کتێبخانە</string>
+    <string name="setcat_tab_search">بەدواداگەڕان</string>
+    <string name="tab_home">سەرەکی</string>
+    <string name="tab_explore">گەڕان</string>
+    <string name="setcat_library_navigation_label">گەڕانی کتێبخانە</string>
+    <string name="setcat_library_navigation_desc">شێوازی گۆڕینی نێوان تابەکانی کتێبخانە هەڵبژێرە.</string>
+    <string name="setcat_library_nav_tab_row">ڕیزی تاب (بنەڕەتی)</string>
+    <string name="setcat_library_nav_compact_pill">تۆڕ و دوگمەی بچووک</string>
+
+    <!-- Player Options & Lyrics Providers -->
+    <string name="player_option_add_to_playlist">زیادکردن بۆ لیستی لێدان</string>
+    <string name="player_option_edit_song_info">زانیاری گۆرانی و مێتاداتا</string>
+    <string name="player_option_edit_song_info_desc">بینین و دەستکاریکردنی ناونیشان، هونەرمەند، ئەلبووم، بەرگ</string>
+    <string name="player_option_share_to_stories">هاوبەشکردن بۆ ستۆری</string>
+    <string name="player_option_sleep_timer">کاتژمێری خەوتن</string>
+    <string name="player_option_equalizer">ئیکوالایزەر</string>
+    <string name="player_option_equalizer_desc">کاریگەرییە دەنگییەکان و ڕێکخستن</string>
+    <string name="lyrics_providers_title">دابینکەرانی دەقی گۆرانی</string>
+    <string name="lyrics_providers_subtitle">بۆ ڕیزکردنی پێشینە لە سەرەوە بۆ خوارەوە ڕایبکێشە.</string>
+    <string name="lyrics_providers_reset_cd">گەڕاندنەوەی ڕیزبەندی بنەڕەتی</string>
+    <string name="lyrics_providers_prioritize_title">پێشینەدان بە ڕیزبەندی من</string>
+    <string name="lyrics_providers_prioritize_desc">هەڵبژاردنی باشترین دابینکەر لە سەرووی تایبەتمەندییەکانی تر.</string>
+    <string name="lyrics_providers_drag_cd">ڕابکێشە بۆ ڕیزکردن</string>
+    <string name="action_done">تەواو</string>
+</resources>

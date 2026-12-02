@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_top_bar_title">تنظیمات</string>
+    <string name="settings_accounts_row_title">حساب‌ها</string>
+    <string name="settings_accounts_row_subtitle">مدیریت تلگرام، گوگل درایو، NetEase و سایر سرویس‌ها</string>
+
+    <string name="settings_category_library_title">کتابخانه و منابع</string>
+    <string name="settings_category_library_subtitle">پوشه‌های محلی، اسکنر، منطقه محتوا و فیلترهای منبع</string>
+    <string name="settings_category_content_title">محتوا</string>
+    <string name="settings_category_content_subtitle">کشور محتوا، زبان، فیلترها و منابع پیشنهاد</string>
+    <string name="settings_category_appearance_title">ظاهر</string>
+    <string name="settings_category_appearance_subtitle">پوسته‌ها، چیدمان و سبک‌های بصری</string>
+    <string name="settings_category_playback_title">پخش</string>
+    <string name="settings_category_playback_subtitle">رفتار صدا، محو متقاطع و پخش در پس‌زمینه</string>
+    <string name="settings_category_behavior_title">رفتار</string>
+    <string name="settings_category_behavior_subtitle">ژست‌های لمسی، لرزش و رفتار ناوبری</string>
+    <string name="settings_category_ai_title">یکپارچه‌سازی هوش مصنوعی (β)</string>
+    <string name="settings_category_ai_subtitle">ارائه‌دهندگان هوش مصنوعی، کلیدهای API و تنظیمات مدل</string>
+    <string name="settings_category_backup_title">پشتیبان‌گیری و بازیابی</string>
+    <string name="settings_category_backup_subtitle">خروجی گرفتن و بازیابی داده‌های شخصی برنامه</string>
+    <string name="settings_category_developer_title">گزینه‌های توسعه‌دهنده</string>
+    <string name="settings_category_developer_subtitle">ویژگی‌های آزمایشی و اشکال‌زدایی</string>
+    <string name="settings_category_equalizer_title">جلوه‌های صوتی</string>
+    <string name="settings_category_equalizer_subtitle">اکولایزر پارامتریک، AutoEQ، شبیه‌سازی سه‌بعدی و ریورب</string>
+    <string name="settings_category_device_capabilities_title">قابلیت‌های دستگاه</string>
+    <string name="settings_category_device_capabilities_subtitle">مشخصات صدا، کدک‌ها و اطلاعات رمزگشا</string>
+    <string name="settings_category_about_title">درباره</string>
+    <string name="settings_category_about_subtitle">اطلاعات برنامه، نسخه و عوامل</string>
+
+    <string name="label_on">روشن</string>
+    <string name="label_off">خاموش</string>
+    <string name="label_enabled">فعال</string>
+    <string name="label_disabled">غیرفعال</string>
+    <string name="cd_open">باز کردن</string>
+    <string name="cd_select_all">انتخاب همه</string>
+    <string name="cd_clear_selection">پاک کردن انتخاب</string>
+    <string name="cd_close_notice">بستن اعلان</string>
+
+    <!-- Appearance & Background Wallpaper -->
+    <string name="setcat_global_theme">پوسته سراسری</string>
+    <string name="setcat_language_label">زبان برنامه</string>
+    <string name="setcat_language_desc">زبان مورد استفاده در رابط کاربری برنامه را انتخاب کنید.</string>
+    <string name="setcat_language_system">پیش‌فرض سیستم</string>
+    <string name="setcat_language_persian">فارسی</string>
+    <string name="setcat_language_kurdish">کوردی</string>
+    <string name="setcat_app_background">پس‌زمینه برنامه</string>
+    <string name="setcat_background_wallpaper_label">تصویر پس‌زمینه</string>
+    <string name="setcat_background_wallpaper_desc">انتخاب پس‌زمینه محیطی نیمه بالایی برای صفحات خانه و کاوش</string>
+    <string name="setcat_bg_style_default">پیش‌فرض (رنگ ثابت)</string>
+    <string name="setcat_bg_style_gradient_blur">محو گرادیان (Material You)</string>
+    <string name="setcat_bg_style_music_notes">نت‌های موسیقی (تاریک/روشن خودکار)</string>
+    <string name="setcat_bg_style_live_blur">محو زنده (کاور آهنگ در حال پخش)</string>
+    <string name="setcat_bg_style_custom">تصویر سفارشی از گالری</string>
+    <string name="setcat_wallpaper_opacity">شفافیت پس‌زمینه</string>
+    <string name="setcat_wallpaper_blur">میزان محوی پس‌زمینه</string>
+
+    <string name="setcat_app_theme_label">پوسته برنامه</string>
+    <string name="setcat_app_theme_desc">تغییر بین حالت روشن، تاریک یا پیروی از سیستم.</string>
+    <string name="setcat_app_font_label">فونت برنامه</string>
+    <string name="setcat_app_font_desc">انتخاب بین فونت PixelMusic و فونت پیش‌فرض سیستم.</string>
+    <string name="setcat_font_pixelmusic">پیش‌فرض PixelMusic</string>
+    <string name="setcat_font_system">پیش‌فرض سیستم</string>
+    <string name="setcat_theme_light">پوسته روشن</string>
+    <string name="setcat_theme_dark">پوسته تاریک</string>
+    <string name="setcat_theme_follow_system">پیروی از سیستم</string>
+    <string name="setcat_app_color_palette_label">پالت رنگ برنامه</string>
+    <string name="setcat_app_color_palette_desc">انتخاب طرح رنگ یا هماهنگی با رنگ‌های پویا سیستم.</string>
+    <string name="setcat_color_palette_dynamic">پویا (سیستم)</string>
+    <string name="setcat_color_palette_bw">سیاه و سفید</string>
+    <string name="setcat_color_palette_album_art">زنده (کاور آلبوم)</string>
+    <string name="setcat_color_palette_yellow">زرد تک‌رنگ</string>
+    <string name="setcat_color_palette_sage">سبز مریم‌گلی (نعنایی)</string>
+    <string name="setcat_color_palette_peach">مرجانی هلویی</string>
+    <string name="setcat_color_palette_ocean">آبی اقیانوسی</string>
+    <string name="setcat_color_palette_lavender">اسطوخودوسی</string>
+    <string name="setcat_color_palette_rose">کوارتز صورتی</string>
+    <string name="setcat_color_palette_crimson">زرشکی</string>
+    <string name="setcat_color_palette_teal">سبز آبی تیره</string>
+    <string name="setcat_color_palette_espresso">موکا</string>
+
+    <string name="setcat_now_playing">در حال پخش</string>
+    <string name="setcat_player_theme_label">پوسته پخش‌کننده</string>
+    <string name="setcat_player_theme_desc">ظاهر پخش‌کننده شناور را انتخاب کنید.</string>
+    <string name="setcat_player_theme_album_art">کاور آلبوم</string>
+    <string name="setcat_player_theme_dynamic">پویا سیستم</string>
+    <string name="setcat_player_design_style_label">سبک طراحی پخش‌کننده</string>
+    <string name="setcat_player_design_style_desc">چیدمان و سبک صفحه در حال پخش را انتخاب کنید</string>
+    <string name="setcat_player_design_default">پیش‌فرض</string>
+    <string name="setcat_player_design_immersive">فراگیر</string>
+    <string name="setcat_player_design_immersive_extended">فراگیر گسترده</string>
+    <string name="setcat_player_design_complex">پیچیده</string>
+    <string name="setcat_player_design_wave">موج</string>
+    <string name="setcat_player_design_pillars">ستون‌ها</string>
+    <string name="setcat_player_design_expressive">گویا</string>
+    <string name="setcat_show_player_file_info_title">نمایش اطلاعات فایل پخش‌کننده</string>
+    <string name="setcat_show_player_file_info_subtitle">نمایش کدک، نرخ بیت و نرخ نمونه‌برداری در بخش پیشرفت پخش.</string>
+    <string name="setcat_album_art_palette_title">سبک پالت کاور آلبوم</string>
+    <string name="setcat_album_art_palette_subtitle">فعلی: %1$s. باز کردن پیش‌نمایش زنده و انتخاب سبک.</string>
+
+    <string name="setcat_app_navigation_section">ناوبری برنامه</string>
+    <string name="setcat_default_tab_label">تب پیش‌فرض</string>
+    <string name="setcat_default_tab_desc">تبی که هنگام شروع PixelMusic باز می‌شود را انتخاب کنید.</string>
+    <string name="setcat_tab_home">خانه</string>
+    <string name="setcat_tab_explore">کاوش</string>
+    <string name="setcat_tab_library">کتابخانه</string>
+    <string name="setcat_tab_search">جستجو</string>
+    <string name="tab_home">خانه</string>
+    <string name="tab_explore">کاوش</string>
+    <string name="setcat_library_navigation_label">ناوبری کتابخانه</string>
+    <string name="setcat_library_navigation_desc">نحوه جابجایی بین تب‌های کتابخانه را انتخاب کنید.</string>
+    <string name="setcat_library_nav_tab_row">ردیف تب (پیش‌فرض)</string>
+    <string name="setcat_library_nav_compact_pill">کپسول فشرده و شبکه</string>
+
+    <!-- Player Options & Lyrics Providers -->
+    <string name="player_option_add_to_playlist">افزودن به لیست پخش</string>
+    <string name="player_option_edit_song_info">اطلاعات آهنگ و متادیتا</string>
+    <string name="player_option_edit_song_info_desc">مشاهده و ویرایش عنوان، هنرمند، آلبوم، کاور</string>
+    <string name="player_option_share_to_stories">اشتراک‌گذاری در استوری</string>
+    <string name="player_option_sleep_timer">تایمر خواب</string>
+    <string name="player_option_equalizer">اکولایزر</string>
+    <string name="player_option_equalizer_desc">جلوه‌های صوتی و تنظیم صدا</string>
+    <string name="lyrics_providers_title">ارائه‌دهندگان متن ترانه</string>
+    <string name="lyrics_providers_subtitle">برای مرتب‌سازی اولویت از بالا به پایین بکشید.</string>
+    <string name="lyrics_providers_reset_cd">بازنشانی ترتیب پیش‌فرض</string>
+    <string name="lyrics_providers_prioritize_title">اولویت‌دهی به ترتیب من</string>
+    <string name="lyrics_providers_prioritize_desc">انتخاب ارائه‌دهنده برتر به جای ویژگی‌هایی مانند دوئت یا زمان‌بندی کلمه‌ای.</string>
+    <string name="lyrics_providers_drag_cd">برای مرتب‌سازی بکشید</string>
+    <string name="action_done">انجام شد</string>
+</resources>

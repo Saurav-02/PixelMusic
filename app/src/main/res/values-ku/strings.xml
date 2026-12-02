@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pixel Music</string>
+    <string name="dismiss">لابردن</string>
+    <string name="error">هەڵە</string>
+    <string name="ok">باشە</string>
+    <string name="cancel">پاشگەزبوونەوە</string>
+    <string name="import_file">هاوردەکردن</string>
+    <string name="search">گەڕان</string>
+    <string name="lyrics">دەقی گۆرانی</string>
+    <string name="close_lyrics_sheet">داخستنی پەڕەی دەقی گۆرانی</string>
+    <string name="loading_lyrics">بارکردنی دەقی گۆرانی…</string>
+    <string name="cant_find_lyrics">دەقی ئەم گۆرانییە نەدۆزرایەوە.</string>
+    <string name="lyrics_provided_by">دابینکراوە لەلایەن</string>
+    <string name="lyrics_not_found">دەقی گۆرانی نەدۆزرایەوە</string>
+    <string name="search_lyrics_online_prompt">دەتەوێت بە شێوەی ئۆنلاین بۆ دەقی گۆرانی بگەڕێیت؟</string>
+    <string name="searching_lyrics">گەڕان بۆ دەقی گۆرانی…</string>
+    <string name="save_lyrics_as_lrc">پاشەکەوتکردنی دەقی گۆرانی وەک ‎.lrc</string>
+    <string name="save_lyrics_dialog_title">پاشەکەوتکردنی دەقی گۆرانی</string>
+    <string name="save_synced_lyrics">هاوکاتکراو (بە کاتەوە)</string>
+    <string name="save_plain_lyrics">سادە (تەنها دەق)</string>
+    <string name="lyrics_sync_offset">ڕێکخستنی هاوکاتکردن</string>
+    <string name="lyrics_sync_offset_reset">سەرەتا</string>
+    <string name="lyrics_earlier">زووتر</string>
+    <string name="lyrics_later">درەنگتر</string>
+    <string name="unknown_song_title">گۆرانی نەناسراو</string>
+    <string name="unknown_artist">هونەرمەندی نەناسراو</string>
+    <string name="unknown_album">ئەلبوومی نەناسراو</string>
+    <string name="open_full_player">کردنەوەی لێدەری تەواو</string>
+    <string name="previous_track">گۆرانی پێشوو</string>
+    <string name="next_track">گۆرانی دواتر</string>
+    <string name="pause_playback">وەستانی لێدان</string>
+    <string name="play_playback">لێدان</string>
+</resources>
