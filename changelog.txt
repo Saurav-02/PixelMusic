@@ -1,0 +1,13 @@
+**What's New in PixelMusic**
+
+* 🎉 **Pixel Wrapped & Listening Stats:** A full year-in-review story with 11 animated slides, artist quiz, shareable bento card, highlight audio reels, streaks, and daily deltas—available in both Online and Offline editions, with backup merge support.
+* 🔄 **YouTube Music Account Parity:** Your YouTube Music account is now the source of truth—full library sync reconciliation, real likes and playlist edits, subscriptions, album/playlist save toggles, podcast sync, pull-to-refresh sync, and your real channel profile in Settings.
+* 📈 **Better Recommendations & Play History:** Plays inside PixelMusic now report directly to your real YouTube Music history for more accurate recommendations and mixes.
+* 🎧 **Rebuilt Last.fm & Smart Mixes:** Rebuilt as a login-only web client without API key limits, plus automatic YouTube playlist upload with local deduplication for Smart Mix and AI playlists.
+* 🚗 **Android Auto Upgrade:** Full Car App Library interface with tabs, grids, synced lyrics, voice search, playback resumption, cloud playlists, and Queue in place of Favorites.
+* 🤝 **PixelJam Sync Restored:** Restored full host queue broadcasting, track sync, and session state across PixelJam rooms.
+* ✅ **Multi-Select & Batch Downloads:** Select multiple tracks across Queue, Playlists, Albums, Artists, Search, Charts, Daily Mix, and Recently Played for batch actions and downloads.
+* ✨ **Thinking Orbs & Source Sync Beacon:** New zero-allocation Thinking Orbs for AI/Smart Mix generation, particle morphing on the music-recognition orb, and an AGSL Source Sync Beacon animation across sheets (Android 15+).
+* 🔐 **YouTube Sign-In Gate:** YTM edition now guides sign-in cleanly with reliable manual token and cookie login, while pointing offline-only users to the Offline edition.
+* ✂️ **Offline Edition Upgrades:** Built-in Ringtone Trimmer with set-as-ringtone, online cover-art fetcher in the song editor, local artists in the Library Artists tab, and automatic ringtone exclusion from scans.
+* 📝 **Lyrics & Visual Identity:** Distinct visual identities per lyrics style, smoother Focus Drift animation, and a new header red-dot What's New card stack.

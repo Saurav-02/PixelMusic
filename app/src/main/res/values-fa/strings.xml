@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pixel Music</string>
+    <string name="dismiss">رد کردن</string>
+    <string name="error">خطا</string>
+    <string name="ok">تأیید</string>
+    <string name="cancel">لغو</string>
+    <string name="import_file">وارد کردن</string>
+    <string name="search">جستجو</string>
+    <string name="lyrics">متن ترانه</string>
+    <string name="close_lyrics_sheet">بستن صفحه متن ترانه</string>
+    <string name="loading_lyrics">در حال بارگذاری متن ترانه…</string>
+    <string name="cant_find_lyrics">متن ترانه‌ای برای این آهنگ پیدا نشد.</string>
+    <string name="lyrics_provided_by">ارائه‌شده توسط</string>
+    <string name="lyrics_not_found">متن ترانه پیدا نشد</string>
+    <string name="search_lyrics_online_prompt">آیا می‌خواهید متن ترانه را آنلاین جستجو کنید؟</string>
+    <string name="searching_lyrics">در حال جستجوی متن ترانه…</string>
+    <string name="save_lyrics_as_lrc">ذخیره متن ترانه به عنوان ‎.lrc</string>
+    <string name="save_lyrics_dialog_title">ذخیره متن ترانه</string>
+    <string name="save_synced_lyrics">همگام‌سازی‌شده (با زمان‌بندی)</string>
+    <string name="save_plain_lyrics">ساده (فقط متن)</string>
+    <string name="lyrics_sync_offset">تنظیم همگام‌سازی متن</string>
+    <string name="lyrics_sync_offset_reset">بازنشانی</string>
+    <string name="lyrics_earlier">زودتر</string>
+    <string name="lyrics_later">دیرتر</string>
+    <string name="unknown_song_title">آهنگ ناشناس</string>
+    <string name="unknown_artist">هنرمند ناشناس</string>
+    <string name="unknown_album">آلبوم ناشناس</string>
+    <string name="open_full_player">باز کردن پخش‌کننده کامل</string>
+    <string name="previous_track">آهنگ قبلی</string>
+    <string name="next_track">آهنگ بعدی</string>
+    <string name="pause_playback">توقف پخش</string>
+    <string name="play_playback">پخش</string>
+</resources>
